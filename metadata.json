@@ -1,0 +1,6 @@
+{
+  "name": "GPS Camera",
+  "description": "Native Android GPS photography app with CameraX, live GPS/compass telemetry, automatic full-width white GPS photo stamping, offline support, interactive map, and Maps Grounding place insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

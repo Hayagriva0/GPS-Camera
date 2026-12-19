@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">GPS Camera</string>
+
+    <!-- Navigation & Destinations -->
+    <string name="nav_camera">Camera</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera_title">Camera Access Needed</string>
+    <string name="permission_grant_button">Allow Permissions</string>
+    <string name="permission_camera_only_button">Continue Without Location</string>
+    <string name="permission_open_settings">Open App Settings</string>
+
+    <!-- GPS Status -->
+    <string name="gps_status_offline">Offline Mode</string>
+
+    <!-- Location Off Alert -->
+    <string name="location_off_title">Location is off</string>
+    <string name="location_off_message">Some features of this app may not work properly without location.</string>
+    <string name="location_off_turn_on">Turn On Location</string>
+    <string name="location_off_open_settings">Open Settings</string>
+    <string name="location_off_not_now">Not now</string>
+    <string name="location_off_pill_label">Location off · Turn on</string>
+    <string name="cd_location_off_icon">Device location is turned off</string>
+
+    <!-- Camera Actions -->
+    <string name="cd_shutter">Capture GPS-stamped photo</string>
+    <string name="cd_switch_camera">Switch front or rear camera</string>
+    <string name="cd_flash">Toggle camera flash mode</string>
+    <string name="cd_gallery_shortcut">Open photo gallery</string>
+    <string name="cd_map_shortcut">Open interactive map</string>
+    <string name="cd_settings_shortcut">Open settings</string>
+    <string name="cd_dashboard_shortcut">Open home dashboard</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share">Share photograph</string>
+    <string name="cd_delete">Delete photograph</string>
+    <string name="cd_grid_toggle">Toggle camera grid lines</string>
+
+    <!-- Gallery & Details -->
+    <string name="gallery_empty_title">No GPS Photos Yet</string>
+    <string name="gallery_empty_subtitle">Capture your first field photo to automatically stamp live GPS coordinates, address, weather, and map data.</string>
+    <string name="gallery_capture_now">Open Camera</string>
+    <string name="delete_confirm_title">Delete Photo?</string>
+    <string name="delete_confirm_message">This will remove the stamped photograph from your device gallery and delete its local GPS record.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_share">Share</string>
+    <string name="action_view_on_map">View on Map</string>
+
+    <!-- Custom & Saved Addresses -->
+    <string name="saved_addresses_title">Saved Addresses</string>
+    <string name="edit_address_title">Edit Address</string>
+    <string name="add_address_title">Add Address</string>
+    <string name="search_area_hint">Search for area</string>
+    <string name="address_name_label">Address name</string>
+    <string name="address_name_hint">e.g. Client – John Smith</string>
+    <string name="address_name_helper">For reference only. Not shown on stamp.</string>
+    <string name="address_shown_header">Address shown on photos</string>
+    <string name="address_field_label">Address</string>
+    <string name="city_field_label">City</string>
+    <string name="state_field_label">State</string>
+    <string name="country_field_label">Country</string>
+    <string name="map_coordinates_header">Map coordinates</string>
+    <string name="address_radius_header">Address radius</string>
+    <string name="save_address_button">Save Address</string>
+    <string name="cd_copy_coordinates">Copy map coordinates</string>
+    <string name="cd_switch_map_layer">Switch map layer</string>
+    <string name="cd_center_my_location">Center on my location</string>
+    <string name="cd_search_area">Search area</string>
+    <string name="cd_toggle_map_list">Show photo pins list</string>
+    <string name="cd_show_map">Show interactive map</string>
+</resources>

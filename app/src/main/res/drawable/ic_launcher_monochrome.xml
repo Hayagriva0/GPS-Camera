@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Re-centered at (54, 54) strictly within 57dp radial diameter inside Android's 66dp safe circle -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.92"
+        android:scaleY="0.92"
+        android:translateX="3.5"
+        android:translateY="2.5">
+        <!-- Camera body silhouette with lens cutout and integrated GPS pin clearance -->
+        <path
+            android:fillColor="#000000"
+            android:fillType="evenOdd"
+            android:pathData="M34,36 L42,36 C43.2,36 44,36.8 44,38 L44,40 L57,40 C56.2,44.2 57.6,48.5 60.5,52.2 L65.5,58.2 L70.5,52.2 C72.1,50.2 73.3,48.1 74,46 L74,66 C74,70.4 70.4,74 66,74 L34,74 C29.6,74 26,70.4 26,66 L26,48 C26,43.6 29.6,40 34,40 L34,38 C34,36.8 34.8,36 36,36 Z M50,48 A9,9 0 1,0 50,66 A9,9 0 1,0 50,48 Z" />
+        <!-- Inner camera aperture dot -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M50,52.5 A4.5,4.5 0 1,0 50,61.5 A4.5,4.5 0 1,0 50,52.5 Z" />
+        <!-- Top-right GPS location pin with cutout hole -->
+        <path
+            android:fillColor="#000000"
+            android:fillType="evenOdd"
+            android:pathData="M65.5,29 C60.3,29 56,33.2 56,38.4 C56,44.8 65.5,54.5 65.5,54.5 C65.5,54.5 75,44.8 75,38.4 C75,33.2 70.7,29 65.5,29 Z M65.5,34.8 A3.6,3.6 0 1,1 65.5,42 A3.6,3.6 0 1,1 65.5,34.8 Z" />
+    </group>
+</vector>
